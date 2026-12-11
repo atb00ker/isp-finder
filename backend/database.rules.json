@@ -1,0 +1,8 @@
+{
+  "rules": {
+    "isplist": {
+      ".read": true,
+      ".write": "auth != null && auth.uid == 'sample_allow_long_uid'"
+    }
+  }
+}
